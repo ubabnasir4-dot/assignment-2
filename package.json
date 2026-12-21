@@ -1,0 +1,16 @@
+{
+  "name": "campusconnect",
+  "version": "1.0.0",
+  "description": "Simple Express and SQLite security assignment",
+  "main": "secure.js",
+  "scripts": {
+    "insecure": "node insecure.js",
+    "secure": "node secure.js",
+    "upload": "node upload.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "multer": "^2.5.0",
+    "sqlite3": "^6.0.1"
+  }
+}
